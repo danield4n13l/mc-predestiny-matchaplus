@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/global_packs.toml"
-hash = "368d70a9425675aa49d067a51fbc0724f4b18a7fa3b417e337050d6b3de83669"
-
-[[files]]
 file = "config/isxander-main-menu-credits.json"
 hash = "75751884a992d69ebd68f09c6a3f130e93fadad826510ac58fc79de2a7c6342c"
 
@@ -442,7 +438,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "aed9510382d0c5079e329ac49817e2676b7cc5a3bedb2313ebc1a029d6217501"
+hash = "47b1525f4e96f75e63335535cb286f7142ebba3fe97cb661c7354d9dcfc089aa"
 metafile = true
 
 [[files]]
@@ -663,6 +659,11 @@ metafile = true
 [[files]]
 file = "mods/overflowing-bars.pw.toml"
 hash = "37974a3f2fadbac2b37e77f82a680bd69b98d1d69932113b3fd670ad708bd3df"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "7190919f2066ac3602b359f3662ef53a2af097694ab7dc6ff3a817328765e774"
 metafile = true
 
 [[files]]
