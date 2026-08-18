@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/fabric_loader_dependencies.json"
-hash = "4ad378519e43ab82c3ab3fe390f765e1486551397ade718bbb441039cc39dcb6"
-
-[[files]]
 file = "config/global_packs.toml"
 hash = "368d70a9425675aa49d067a51fbc0724f4b18a7fa3b417e337050d6b3de83669"
 
@@ -15,6 +11,10 @@ hash = "75751884a992d69ebd68f09c6a3f130e93fadad826510ac58fc79de2a7c6342c"
 [[files]]
 file = "config/modpack_defaults/config/BBEConfig.json"
 hash = "e5f2ee57e9f9c0bd81af26c1918ceee988b3d726014c411f439406dc0fe60ef1"
+
+[[files]]
+file = "config/modpack_defaults/config/MouseTweaks.cfg"
+hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
 file = "config/modpack_defaults/config/NoChatReports/NCR-Client.json"
@@ -46,7 +46,11 @@ hash = "e9e5119a09b200f218354d9530ed0fd946f322ecfe4b5b4f55d30e2c8de3594b"
 
 [[files]]
 file = "config/modpack_defaults/config/advancementplaques.toml"
-hash = "10739edf47f0b6fb77211560a86b5933f7d16c6b766253dc8aef7605db759e46"
+hash = "239d6ac23732adcb16cade83267523985fb29a2ce616b8086f159bcce41b72f8"
+
+[[files]]
+file = "config/modpack_defaults/config/autorun.properties"
+hash = "dc5e49b748150e48e5be1472887fcda1255c7c5582af706a2cbc9f776bb3332c"
 
 [[files]]
 file = "config/modpack_defaults/config/betteradvancements.json"
@@ -81,8 +85,12 @@ file = "config/modpack_defaults/config/cape-provider/config.json"
 hash = "bfaed4a90f4b3b2ddb8fce57a7c4d9d2011a154c7f6bd8f005e79dff8ead6230"
 
 [[files]]
+file = "config/modpack_defaults/config/continuity.json"
+hash = "28eaff624c99a24e49882e5f56496a9e0f55e9a25e583e9313b0360494810b65"
+
+[[files]]
 file = "config/modpack_defaults/config/controlify/controlify.json"
-hash = "7e47792df746917052dfbcc554588fe7fc775d0f710a624adb952d2292fdc2ab"
+hash = "5c10bea10a3cbe7faef07f248e413fc78f443301fe758495adcf57f166d896b8"
 
 [[files]]
 file = "config/modpack_defaults/config/controlify/profile-1.json"
@@ -101,8 +109,16 @@ file = "config/modpack_defaults/config/dynamic_fps.json"
 hash = "f773c03c1cce5797e4d4698939ba8a06f421101a0403b8e018c3f3d86e752a45"
 
 [[files]]
+file = "config/modpack_defaults/config/dynamiccrosshair.json5"
+hash = "73ee72b678319124c3212f1fb81aec18b6bd77a27e33e71849e59a77f8e622bf"
+
+[[files]]
+file = "config/modpack_defaults/config/entity_model_features.json"
+hash = "6bfc37d85bd4e0b76ed3a477d5feeec148c7f758018f741d709f4aa90b0c12b3"
+
+[[files]]
 file = "config/modpack_defaults/config/entity_texture_features.json"
-hash = "5bdf223d2b23ce7c1c6758bebc7bb590cf8f266c9e35c4dab9a46557061faff5"
+hash = "5aab94d6d491ef0da6b647468aba7aa764b60d37bf543eabfaaba479848e5487"
 
 [[files]]
 file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
@@ -150,7 +166,7 @@ hash = "57b848fb6d7c03b6124297de49b1e4cb169e74db042c74aecf79f035ae2f3980"
 
 [[files]]
 file = "config/modpack_defaults/config/modmenu.json"
-hash = "d144eb4f917e6cc69750fbf19cbac35e90e023e6046ce0989bbb1eb9313b5cac"
+hash = "b0365fb5d7508ebcce7d734d7e5e8bf6c51e1060c3c5689648126d86514373ab"
 
 [[files]]
 file = "config/modpack_defaults/config/moreculling.toml"
@@ -159,6 +175,26 @@ hash = "0aa6fc5bdb5d4276425b4885c3878403fa47cc5ed84a62a12ca7b93d873b64d6"
 [[files]]
 file = "config/modpack_defaults/config/no-command-confirm.json"
 hash = "f18f1edd39ce8d6ca5b40efacf711355e8a2cbe4069ce4b62f27c7b4d35dd641"
+
+[[files]]
+file = "config/modpack_defaults/config/packed_packs/config.json"
+hash = "c41b6772d4bc58aec7adcf35ac58afbf8f764dfbd9840d5b09317f6d5744f611"
+
+[[files]]
+file = "config/modpack_defaults/config/packed_packs/config.meta.json"
+hash = "8eed792d007c0b3a00e2e3d8ef30aa31aacb46cb5174e8a8f9493483bf3f2bf1"
+
+[[files]]
+file = "config/modpack_defaults/config/packed_packs/profiles/resourcepacks/Default.profile.json"
+hash = "604af6b96193c6f71ceaa4757d96862cad3f9bf73675f6e04bb760ffa2081513"
+
+[[files]]
+file = "config/modpack_defaults/config/pickupnotifier-client.toml"
+hash = "878c0031b8433cf27416e34526b481dddcdb819629bc7564f088994317d1cb22"
+
+[[files]]
+file = "config/modpack_defaults/config/pickupnotifier-server.toml"
+hash = "366e4ecc436776ae1031107b235a524a040e75c276de3531d7298351fdd0c8c5"
 
 [[files]]
 file = "config/modpack_defaults/config/planeadvancements.json"
@@ -182,7 +218,7 @@ hash = "3630be880dc7f037238b7e6347201d4f716ffc7e16db0a1498ef2f775cf8f5be"
 
 [[files]]
 file = "config/modpack_defaults/config/shouldersurfing-client.toml"
-hash = "b4e6abc1e713b12f70260e3e783ac9f4df6ffd1f111fa810f124ac86472fcd17"
+hash = "da2c74161f26a9a39ca084f086386caacae39f19cdeb30fe8792626054d562b5"
 
 [[files]]
 file = "config/modpack_defaults/config/sodium-extra-options.json"
@@ -193,8 +229,56 @@ file = "config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json"
 hash = "4773ede8076bdbcfb6b8ea3de058a56120aa7438ee6b25de297c10aa8f5ce393"
 
 [[files]]
+file = "config/modpack_defaults/config/sorted.json"
+hash = "d369e339aca1d03a394db3921c53377d96600d00693751c0f685cc3ae63351a5"
+
+[[files]]
+file = "config/modpack_defaults/config/sound_physics_remastered/occlusion.properties"
+hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+
+[[files]]
+file = "config/modpack_defaults/config/sound_physics_remastered/reflectivity.properties"
+hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+
+[[files]]
+file = "config/modpack_defaults/config/sound_physics_remastered/sound_rates.properties"
+hash = "5cbe5487634c66378628f46c9c5310b913f8a08a69c2cc8deeee3754a6495105"
+
+[[files]]
+file = "config/modpack_defaults/config/sound_physics_remastered/soundphysics.properties"
+hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
+
+[[files]]
+file = "config/modpack_defaults/config/sounds/chat.json"
+hash = "ba11571b40314ad962cff173070250f6b6f991e4b8fcce87720e49e899b73a1d"
+
+[[files]]
+file = "config/modpack_defaults/config/sounds/event.json"
+hash = "4ef3fe2744c42c1e34b612803af68c2043031e70e53b6da61d29047019bfc001"
+
+[[files]]
+file = "config/modpack_defaults/config/sounds/mod_utils.json"
+hash = "d2517d46af150921582220fa0cd2c23ceb30963a7044fe21cc7b8552c5ad83da"
+
+[[files]]
+file = "config/modpack_defaults/config/sounds/ui.json"
+hash = "2c5de40d9e9986dfb220b22078b1cc921133c17b47cc4d4d1efc008e02719289"
+
+[[files]]
+file = "config/modpack_defaults/config/sounds/world.json"
+hash = "e698f9f2184dad829d45013b85d821abce38a024d47822cbac5846778ca398a2"
+
+[[files]]
 file = "config/modpack_defaults/config/status-effect-bars.json"
 hash = "9d6b9cee844e073d40de18fdfb268c267978a3cb0e64f1d1f17f79e6bf688a70"
+
+[[files]]
+file = "config/modpack_defaults/config/stylisheffects-client.toml"
+hash = "780ca861c3a6644bfd6a871fd606103485a1a2f13d193cd27c887b9b233ec558"
+
+[[files]]
+file = "config/modpack_defaults/config/zoomify.json"
+hash = "10eae9502d509e34b1c2a8b2270b541d8141c88eb5cd214be51ef6b405b5ac00"
 
 [[files]]
 file = "config/modpack_defaults/debug-profile.json"
@@ -226,6 +310,10 @@ metafile = true
 file = "datapacks/waystones-data-pack.pw.toml"
 hash = "6af80a55317f9a5df23fdc3ac1096f6f2613dd05e6d592212cffef7900537633"
 metafile = true
+
+[[files]]
+file = "icon.png"
+hash = "41222d5b6fd973b03eb1a28bacc8d02cf25d363afceeba03149d1ae7fbf977dd"
 
 [[files]]
 file = "mods/advancement-plaques.pw.toml"
@@ -448,11 +536,6 @@ hash = "a801fd4c4e000d9cefd8a4e3ca8b44eb7f569c6f1f8d4d0e6bdf6f387969c3ac"
 metafile = true
 
 [[files]]
-file = "mods/globalpacks.pw.toml"
-hash = "40e90e4fcf96b43a76dd16f48d5fdb0b91d74dcf60fb34a39e58a5bdfb2abf72"
-metafile = true
-
-[[files]]
 file = "mods/held-item-tooltips.pw.toml"
 hash = "b79b53ce8e5c66b90c7a58d3f7e6311c4749cbf44ef04bc1e574ea047f1061e1"
 metafile = true
@@ -470,11 +553,6 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4558d459a64d360ef8954016a272f690b45e74fe8f078388a5a6329e5fa973f6"
-metafile = true
-
-[[files]]
-file = "mods/inventory-management.pw.toml"
-hash = "405ee74656b1753351e744000b3c10126f107e8c9233ff97915452dbc334568e"
 metafile = true
 
 [[files]]
@@ -553,6 +631,11 @@ hash = "fd30a8c75cdbc927258b3729c05363890dcac9a99ed1d3b85db322712a15a758"
 metafile = true
 
 [[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "e37b46af7cfa8f24e9895c37789b43d80d8abe519becf4f08d9e1ea1529fc126"
+metafile = true
+
+[[files]]
 file = "mods/mru.pw.toml"
 hash = "25b8a0794de4335f7483f280b6b2aa678483ad349cab2a27f6006b18000ec413"
 metafile = true
@@ -568,6 +651,11 @@ hash = "346b40edd12dcca3de15ba313fec7d81703c76e82fc0b2199b855d8527c8ef05"
 metafile = true
 
 [[files]]
+file = "mods/open-together.pw.toml"
+hash = "d3b5d539256b396137784295ab560915df3b6cd50a0758857c8cc663828dac28"
+metafile = true
+
+[[files]]
 file = "mods/optigui.pw.toml"
 hash = "b962f94227f63b7330ec6de16b637aed463cbff0dd58c88dca5ba4180f6e71d1"
 metafile = true
@@ -575,6 +663,11 @@ metafile = true
 [[files]]
 file = "mods/overflowing-bars.pw.toml"
 hash = "37974a3f2fadbac2b37e77f82a680bd69b98d1d69932113b3fd670ad708bd3df"
+metafile = true
+
+[[files]]
+file = "mods/pick-up-notifier.pw.toml"
+hash = "cb97138eae13d3b0069f1705ec0e9da41a2bf5ec2114ce8b9b17909186efe738"
 metafile = true
 
 [[files]]
@@ -643,6 +736,11 @@ hash = "a899b14d4bbab643586ac2734da162e9cae579d461f81776804c598a03297ebe"
 metafile = true
 
 [[files]]
+file = "mods/sorted.pw.toml"
+hash = "9ec5b82e8428c91f6015f781654c5b9379a42f06a26a614f5ac910321c138abd"
+metafile = true
+
+[[files]]
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "cfd82363b33192a90d7f0e63dc6149f9b37507d8ee428fc1cfdea48063a91720"
 metafile = true
@@ -670,6 +768,11 @@ metafile = true
 [[files]]
 file = "mods/status-effect-bars.pw.toml"
 hash = "a175ca70f988a515935804287a4fa3534ce213365587ddb4bc54c9d127e6eda5"
+metafile = true
+
+[[files]]
+file = "mods/stylish-effects.pw.toml"
+hash = "d3ba77962ad76fc7da05321c105194e44c7624ab1cc904dfe2d79d54ee0fd598"
 metafile = true
 
 [[files]]
@@ -713,8 +816,17 @@ hash = "393c8e4dc6e15eecc32e152d835cd8f3dce96b40b5984ca00b6e0142ede7396f"
 metafile = true
 
 [[files]]
-file = "resourcepacks/chat-reporting-helper.pw.toml"
+file = "resourcepacks/_default_base/chat-reporting-helper.pw.toml"
 hash = "3a34b65d2856f4f75023f02b712583472b3c0e7444b71da3ace465ef389af7d2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/_default_base/packed_packs.folderpack.json"
+hash = "69c010e3b9043d5a49d0b452bf348deecc69f26490116206eb89bee0564cb785"
+
+[[files]]
+file = "resourcepacks/_default_base/translations-for-sodium.pw.toml"
+hash = "c1bd92e3b78c218bab049278422bc2a8d6d865a780ad1fdef1807660ca9631bf"
 metafile = true
 
 [[files]]
@@ -735,11 +847,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/punchy!-compatibility.pw.toml"
 hash = "360b5ed02d5f7d12eb6133917e71e65bb3e266df80b6eabc4ca34d12b2083098"
-metafile = true
-
-[[files]]
-file = "resourcepacks/translations-for-sodium.pw.toml"
-hash = "c1bd92e3b78c218bab049278422bc2a8d6d865a780ad1fdef1807660ca9631bf"
 metafile = true
 
 [[files]]

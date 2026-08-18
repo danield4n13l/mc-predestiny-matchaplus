@@ -1,0 +1,13 @@
+name = "Sorted"
+filename = "sorted-fabric-0.1.11-mc26.x.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vtsGVHan/versions/OpqzDzTf/sorted-fabric-0.1.11-mc26.x.jar"
+hash-format = "sha512"
+hash = "b8f59b68f7729c74ec04774e73d90f8b642e541bc4c18e6d7c2085a66b8ae6324ded53ce2bf060e2c0f178b77b2824ce2ce000c5f1448294a1a3ad5df3c13c6d"
+
+[update]
+[update.modrinth]
+mod-id = "vtsGVHan"
+version = "OpqzDzTf"

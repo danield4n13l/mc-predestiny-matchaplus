@@ -44,7 +44,7 @@
 		#Third person camera z-offset.
 		# Default: 4.0
 		# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-		offset_z = 4.0
+		offset_z = 2.0
 		#Whether to dynamically adjust camera offsets depending on space constraints.
 		dynamic_offsets = true
 		#Size of the offset adjustment per step.
@@ -58,7 +58,7 @@
 			#A list of y-offset presets that can be toggled via the 'Toggle Y-Offset Presets' keybind. WARNING: Duplicate entries can result in undefined behavior!
 			presets_offset_y = []
 			#A list of z-offset presets that can be toggled via the 'Toggle Z-Offset Presets' keybind. WARNING: Duplicate entries can result in undefined behavior!
-			presets_offset_z = []
+			presets_offset_z = ["1.0", "2.0", "4.0"]
 
 		[camera.offset.min]
 			#When x-offset is limited this is the minimum amount.

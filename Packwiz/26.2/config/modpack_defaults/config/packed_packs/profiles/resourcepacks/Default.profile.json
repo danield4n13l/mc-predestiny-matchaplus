@@ -1,0 +1,13 @@
+{
+  "locked": false,
+  "name": "Default",
+  "overrides": {},
+  "packIds": [
+    "continuity:default",
+    "continuity:glass_pane_culling_fix",
+    "file/_default_base",
+    "file/_default_base/Chat Reporting Helper.zip",
+    "file/_default_base/SodiumTranslations.zip",
+    "vanilla"
+  ]
+}

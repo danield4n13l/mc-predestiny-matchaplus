@@ -1,5 +1,5 @@
 {
-  "schema_version": 7,
+  "schema_version": 8,
   "global": {
     "virtual_mouse_screens": [
       "dev.lambdaurora.lambdynlights.gui.SettingsScreen",
@@ -23,6 +23,5 @@
     "seen_servers": [],
     "show_splitscreen_ad": true
   },
-  "devices": {
-  }
+  "devices": {}
 }

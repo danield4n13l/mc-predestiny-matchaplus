@@ -1,0 +1,12 @@
+{
+  "resourcepacks": {
+    "loadDefaultCondition": "NO_OPTIONS_OR_VERSION_FILE",
+    "aliases": {
+      "Default - Base": "file/_default_base"
+    },
+    "defaultProfile": "file/_default_base"
+  },
+  "datapacks": {
+    "aliases": {}
+  }
+}
