@@ -16,7 +16,7 @@ glintStrength:0.75
 preferredGraphicsBackend:"default"
 graphicsPreset:"fancy"
 prioritizeChunkUpdates:1
-fullscreen:true
+fullscreen:false
 exclusiveFullscreen:true
 gamma:0.5
 guiScale:2
@@ -64,7 +64,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","continuity:default","continuity:glass_pane_culling_fix","file/Chat Reporting Helper.zip","file/SodiumTranslations.zip","file/Matcha_Flavoured_1_03.zip","punchy:punchy","file/FreshAnimations_v1.10.5.zip","file/FA+Player-v1.1.zip","file/Modded Swords x Punchy! 1.21.1 v1.3.2.zip","file/vanilla-refresh-1.4.31.zip","file/Waystones_RP_V2.8.zip"]
+resourcePacks:["vanilla","file/_default_base/SodiumTranslations.zip","file/_default_base/Chat Reporting Helper.zip","file/vanilla-refresh-1.4.31.zip","file/Matcha_Flavoured_1_03.zip","file/Waystones_RP_V2.8.zip","continuity:default","continuity:glass_pane_culling_fix","punchy:punchy","file/Modded Swords x Punchy- 1.21.1 v1.3.2.zip","file/FreshAnimations_v1.10.5.zip","file/FA+Player-v1.1.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -185,11 +185,6 @@ key_key.autorun.toggle:key.keyboard.caps.lock
 key_keybinds.bettercombat.feint:key.mouse.left
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_key.brbe.pin:key.keyboard.f
-key_inventorymanagement.keybind.position_edit.player:key.keyboard.unknown
-key_inventorymanagement.keybind.position_edit.container:key.keyboard.unknown
-key_inventorymanagement.keybind.peek_locked_slots:key.keyboard.unknown
-key_inventorymanagement.keybind.hotbar_swap.modifier:key.keyboard.unknown
-key_inventorymanagement.keybind.hotbar_swap.reset:key.keyboard.unknown
 key_key.iteminteractions.toggle_item_contents_tooltip:key.keyboard.unknown
 key_key.iteminteractions.toggle_item_held_by_cursor_tooltip:key.keyboard.unknown
 key_key.jade.config:key.keyboard.keypad.0
@@ -214,6 +209,7 @@ key_mapstitch.key.toggle_grid:key.keyboard.g
 key_mapstitch.key.eject_map:key.keyboard.q
 key_mapstitch.key.toggle_help:key.keyboard.h
 key_key.modmenu.open_menu:key.keyboard.unknown
+key_key.opentogether.toggle_opening_blocks_together:key.keyboard.unknown
 key_key.optigui.inspect:key.keyboard.unknown
 key_key.punchy.open_main_menu:key.keyboard.unknown
 key_key.punchy.inspect:key.keyboard.g
@@ -236,7 +232,10 @@ key_key.shouldersurfing.enter_first_person:key.keyboard.unknown
 key_key.shouldersurfing.enter_third_person_front:key.keyboard.unknown
 key_key.shouldersurfing.enter_third_person_back:key.keyboard.unknown
 key_key.shouldersurfing.enter_shoulder_surfing:key.keyboard.unknown
-key_key.veinminer_client.hold:key.keyboard.left.alt
+key_key.sorted.search:key.keyboard.grave.accent
+key_key.sorted.quick_sort:key.keyboard.r
+key_key.sorted.debug_dump:key.keyboard.p
+key_key.veinminer_client.hold:key.keyboard.left.control
 key_key.veinminer_client.toggle:key.keyboard.unknown
 key_key.veinminer_client.config:key.keyboard.unknown
 key_visualkeymap.key.open_keymap:key.keyboard.unknown

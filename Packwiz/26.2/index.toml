@@ -117,20 +117,20 @@ file = "config/modpack_defaults/config/entity_texture_features.json"
 hash = "5aab94d6d491ef0da6b647468aba7aa764b60d37bf543eabfaaba479848e5487"
 
 [[files]]
-file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "4ad378519e43ab82c3ab3fe390f765e1486551397ade718bbb441039cc39dcb6"
+file = "config/modpack_defaults/config/fallingtree.json"
+hash = "9704d03d869a866e68c5e783025c8720df6d35e3e76c56080e08e9bf6473a341"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
 hash = "17225e085e6759210cec7e829e00c8c90f9c5d38714835cb5da9c98398842f7d"
 
 [[files]]
-file = "config/modpack_defaults/config/global_packs.toml"
-hash = "c6a5e7b076cf584637343e50d0982d169eaafdd97f47093f9ed0dac548ef7af1"
+file = "config/modpack_defaults/config/helditemtooltips-client.toml"
+hash = "ad70f37b674fef101bec50b52ee516e5ce407fe4666c4100408c1e75a9e7c751"
 
 [[files]]
-file = "config/modpack_defaults/config/held-item-info.json"
-hash = "d3adbaca40f3bf3353b98ee95f78d6631354b6841d112492b46ff36922980f65"
+file = "config/modpack_defaults/config/inventory_particles.json5"
+hash = "76719ef00aac2d69bb412c0f913502a7a2af63fa9b49764de6a0ed018a0cc162"
 
 [[files]]
 file = "config/modpack_defaults/config/iris.properties"
@@ -139,6 +139,10 @@ hash = "3f5878535aacbfea79ae6da2f9142963f5662af3141692f0ba945767c9096ce5"
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
 hash = "75751884a992d69ebd68f09c6a3f130e93fadad826510ac58fc79de2a7c6342c"
+
+[[files]]
+file = "config/modpack_defaults/config/iteminteractions-client.toml"
+hash = "6d7984c00734a14be8b50c46f2d2b18877e0695f06112b3467e3639cb24e38c1"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdynlights.toml"
@@ -173,12 +177,28 @@ file = "config/modpack_defaults/config/no-command-confirm.json"
 hash = "f18f1edd39ce8d6ca5b40efacf711355e8a2cbe4069ce4b62f27c7b4d35dd641"
 
 [[files]]
+file = "config/modpack_defaults/config/opentogether-client.toml"
+hash = "b47d8f98d4c3e2c6300feb0608d3bb69589d8a96ae74c1feaef92b55f13cb0e1"
+
+[[files]]
+file = "config/modpack_defaults/config/overflowingbars-client.toml"
+hash = "6f4c27f1ded0464d666c0f0285fc43684955d8b83f4157082ec64c6a94ede78a"
+
+[[files]]
 file = "config/modpack_defaults/config/packed_packs/config.json"
-hash = "c41b6772d4bc58aec7adcf35ac58afbf8f764dfbd9840d5b09317f6d5744f611"
+hash = "99b7b52b9f73438c5d62e688f4e0f128a02009674fd1792198b66eb86b32295e"
 
 [[files]]
 file = "config/modpack_defaults/config/packed_packs/config.meta.json"
-hash = "8eed792d007c0b3a00e2e3d8ef30aa31aacb46cb5174e8a8f9493483bf3f2bf1"
+hash = "351d39530b59847b200545ed85e9e308e1d03ceabf6ef064a301da13ae69c8ac"
+
+[[files]]
+file = "config/modpack_defaults/config/packed_packs/profiles/datapacks/Default (Matcha+).profile.json"
+hash = "9739f2ad0093332057188aeaeb99616899867d54ce7e3398656c305aab4e3932"
+
+[[files]]
+file = "config/modpack_defaults/config/packed_packs/profiles/resourcepacks/Default (Matcha+).profile.json"
+hash = "3371a092697f75e16318021488add699f7138358baea41c45aac2e05d1602f23"
 
 [[files]]
 file = "config/modpack_defaults/config/packed_packs/profiles/resourcepacks/Default.profile.json"
@@ -198,11 +218,11 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/modpack_defaults/config/punchy/merged_animation_selection.json"
-hash = "50e00861222591956b4965a378b3f52b7a5c728d32295bf329df63952dc6e162"
+hash = "8b9a900a6e2a546fc7c8fa2733e42ae762c6e445d9511bf65c68e1d95fa8bcb5"
 
 [[files]]
 file = "config/modpack_defaults/config/punchy/punchy_config.json"
-hash = "afe0db894ba5368a8c4da20fbee56c82d210a4fc76d11b7b7d1473aeb4701acd"
+hash = "19f61f52cffc3ac9788b48a7a4ed78f7795b35975f0fbbe9908fed528ef3f600"
 
 [[files]]
 file = "config/modpack_defaults/config/reeses_sodium_options.json"
@@ -265,10 +285,6 @@ file = "config/modpack_defaults/config/sounds/world.json"
 hash = "e698f9f2184dad829d45013b85d821abce38a024d47822cbac5846778ca398a2"
 
 [[files]]
-file = "config/modpack_defaults/config/status-effect-bars.json"
-hash = "9d6b9cee844e073d40de18fdfb268c267978a3cb0e64f1d1f17f79e6bf688a70"
-
-[[files]]
 file = "config/modpack_defaults/config/stylisheffects-client.toml"
 hash = "780ca861c3a6644bfd6a871fd606103485a1a2f13d193cd27c887b9b233ec558"
 
@@ -281,6 +297,10 @@ file = "config/modpack_defaults/debug-profile.json"
 hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
+file = "config/modpack_defaults/essential/config.toml"
+hash = "09e3d621e90574d0e56ee4fba76ced0cce784f3e6e3ce520c5218c15616c7746"
+
+[[files]]
 file = "config/modpack_defaults/icon.png"
 hash = "bf87f57f2dca13d7f5ed256e815fefa8cff6a1ac748038c96a155a56345caf7f"
 
@@ -290,7 +310,7 @@ hash = "de7bab7e81dbdce1b9636115a1df9024c5fb23e7dc75940825b2176e9d3f590b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "dbb8a9c5dd333f60c7ebd191973ebf878fb440dec88e6349c07389cb3370c4b2"
+hash = "db3bd4361a73055d83040a0479d1e62bff8e94dcdd104ed8c0a8e0d60f30c47b"
 
 [[files]]
 file = "datapacks/matcha-flavoured.pw.toml"
@@ -764,11 +784,6 @@ metafile = true
 [[files]]
 file = "mods/stack-to-nearby-chests.pw.toml"
 hash = "311d7ac3d15c4a0410f01378e2db85688d629405eccb40975471c6e6b5170f7d"
-metafile = true
-
-[[files]]
-file = "mods/status-effect-bars.pw.toml"
-hash = "a175ca70f988a515935804287a4fa3534ce213365587ddb4bc54c9d127e6eda5"
 metafile = true
 
 [[files]]

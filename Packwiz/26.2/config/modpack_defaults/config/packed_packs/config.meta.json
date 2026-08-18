@@ -2,11 +2,18 @@
   "resourcepacks": {
     "loadDefaultCondition": "NO_OPTIONS_OR_VERSION_FILE",
     "aliases": {
-      "Default - Base": "file/_default_base"
+      "Default - Base": "file/_default_base",
+      "regex:vanilla-refresh-((?:\\d+|\\.){3,5})": "file/vanilla-refresh-1.4.31.zip",
+      "regex:Matcha_Flavoured_((?:\\d+|_){3,5})\\..*": "file/Matcha_Flavoured_1_03.zip",
+      "regex:Waystones_RP_V((?:\\d+|\\.){3,5})\\..*": "file/Waystones_RP_V2.8.zip",
+      "regex:FreshAnimations_v((?:\\d+|\\.){3,5})\\..*": "file/FreshAnimations_v1.10.5.zip",
+      "regex:FA\\+Player-v((?:\\d+|\\.){3,5})\\..*": "file/FA+Player-v1.1.zip",
+      "regex:Modded Swords x Punchy- ((?:\\d+|\\.){3,5}) v((?:\\d+|\\.){3,5})\\..*": "file/Modded Swords x Punchy- 1.21.1 v1.3.2.zip"
     },
-    "defaultProfile": "file/_default_base"
+    "defaultProfile": "No Profile"
   },
   "datapacks": {
-    "aliases": {}
+    "aliases": {},
+    "defaultProfile": "No Profile"
   }
 }
