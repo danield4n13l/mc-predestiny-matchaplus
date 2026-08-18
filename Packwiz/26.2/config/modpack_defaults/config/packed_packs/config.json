@@ -1,5 +1,5 @@
 {
-  "devMode": true,
+  "devMode": false,
   "showActionBar": false,
   "hideIncompatible": false,
   "sort": "VANILLA",
@@ -9,10 +9,10 @@
     "hideIncompatibleWarnings": false,
     "additionalFolders": [],
     "rememberLastViewedProfile": false,
-    "lastViewedProfile": "No Profile",
+    "lastViewedProfile": "Default (Matcha+)",
     "profileOrder": [
       "Default",
-      "No Profile"
+      "Default (Matcha+)"
     ]
   },
   "datapacks": {

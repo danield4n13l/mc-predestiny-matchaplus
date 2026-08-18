@@ -1,0 +1,68 @@
+{
+  "locked": false,
+  "name": "Default (Matcha+)",
+  "overrides": {
+    "file/Waystones_RP_V2.8.zip": {
+      "required": true,
+      "position": "BOTTOM"
+    },
+    "file/vanilla-refresh-1.4.31.zip": {
+      "required": true,
+      "position": "BOTTOM"
+    },
+    "file/Matcha_Flavoured_1_03.zip": {
+      "required": true,
+      "position": "BOTTOM"
+    },
+    "continuity:glass_pane_culling_fix": {
+      "position": "BOTTOM"
+    },
+    "continuity:default": {
+      "position": "BOTTOM"
+    },
+    "file/Default - Base/Chat Reporting Helper.zip": {
+      "required": true,
+      "position": "BOTTOM"
+    },
+    "file/Default - Base/SodiumTranslations.zip": {
+      "required": true,
+      "position": "BOTTOM"
+    },
+    "file/Default - Base": {
+      "required": true,
+      "position": "BOTTOM"
+    },
+    "vanilla": {
+      "required": true,
+      "position": "BOTTOM"
+    }
+  },
+  "packIds": [
+    "file/Fresh Animations",
+    "file/Fresh Animations/+1.21.3 Fresh Moves v3.1.1 (With Animated Eyes).zip",
+    "file/Fresh Animations/FA+Player-v1.1.zip",
+    "file/Fresh Animations/FreshAnimations_v1.10.5.zip",
+    "file/Matcha - RP Addons",
+    "file/Matcha - RP Addons/Glowing ores to Matcha_flavoured.zip",
+    "file/Matcha - RP Addons/Matcha_Block_Overlays_1_12.zip",
+    "file/Matcha - RP Addons/FlavoursAnimated-1.1.zip",
+    "file/Matcha - RP Addons/Theone\u0027s Eating Animations (Matcha Expansion).zip",
+    "file/Matcha - RP Addons/Theone\u0027s Eating Animation Pack v1.0.zip",
+    "file/Matcha - RP Addons/Matcha Flavoured (Advancement Plaques + Better Advancements).zip",
+    "file/Matcha - RP Addons/Matcha Bar (Square).zip",
+    "file/Punchy",
+    "file/Punchy/Modded Swords x Punchy- 1.21.1 v1.3.2.zip",
+    "file/Punchy/HyperPunchy-v2.5+.zip",
+    "punchy:punchy",
+    "file/Waystones_RP_V2.8.zip",
+    "file/vanilla-refresh-1.4.31.zip",
+    "continuity:default",
+    "continuity:glass_pane_culling_fix",
+    "file/Matcha_Flavoured_1_12.zip",
+    "file/§bDer\u0027s Shaded Font §532x §3v20§8.zip",
+    "file/Default - Base",
+    "file/Default - Base/Chat Reporting Helper.zip",
+    "file/Default - Base/SodiumTranslations.zip",
+    "vanilla"
+  ]
+}

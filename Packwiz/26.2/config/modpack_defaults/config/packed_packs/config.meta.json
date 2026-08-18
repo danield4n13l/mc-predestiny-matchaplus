@@ -9,19 +9,21 @@
       "regex:file\\/Fresh Animations\\/FreshAnimations_v((?:\\d+|\\.){3,5})\\..*$": "file/Fresh Animations/FreshAnimations_v1.10.5.zip",
       "regex:file\\/Fresh Animations\\/FA\\+Player-v((?:\\d+|\\.){3,5})\\..*$": "file/Fresh Animations/FA+Player-v1.1.zip",
       "regex:file\\/Fresh Animations\\/\\+((?:\\d+|\\.){3,5}) Fresh Moves v((?:\\d+|\\.){3,5})\\..*$": "file/Fresh Animations/+1.21.3 Fresh Moves v3.1.1 (With Animated Eyes).zip",
-      "regex:file\\/Punchy!\\/Modded Swords x Punchy- ((?:\\d+|\\.){3,5}) v((?:\\d+|\\.){3,5})\\..*$": "file/Punchy!/Modded Swords x Punchy- 1.21.1 v1.3.2.zip",
-      "regex:file\\/Punchy!\\/HyperPunchy-v((?:\\d+|\\.){3,5}).*$": "file/Punchy!/HyperPunchy-v2.5+.zip",
+      "regex:file\\/Punchy\\/Modded Swords x Punchy- ((?:\\d+|\\.){3,5}) v((?:\\d+|\\.){3,5})\\..*$": "file/Punchy/Modded Swords x Punchy- 1.21.1 v1.3.2.zip",
+      "regex:file\\/Punchy\\/HyperPunchy-v((?:\\d+|\\.){3,5}).*$": "file/Punchy/HyperPunchy-v2.5+.zip",
       "regex:file\\/Matcha - RP Addons\\/FlavoursAnimated-((?:\\d+|\\.){3,5})\\..*$": "file/Matcha - RP Addons/FlavoursAnimated-1.1.zip",
       "regex:file\\/Matcha - RP Addons\\/Matcha_Block_Overlays_((?:\\d+|_){3,5})\\..*$": "file/Matcha - RP Addons/Matcha_Block_Overlays_1_12.zip",
-      "regex:file\\/Matcha - RP Addons\\/Theone's Eating Animation Pack v((?:\\d+|\\.){3,5})\\..*$": "file/Matcha - RP Addons/Theone's Eating Animation Pack v1.0.zip",
+      "regex:file\\/Matcha - RP Addons\\/Theone\u0027s Eating Animation Pack v((?:\\d+|\\.){3,5})\\..*$": "file/Matcha - RP Addons/Theone\u0027s Eating Animation Pack v1.0.zip",
       "regex:file\\/Matcha - RP Addons\\/Matcha Bar.*$\\.zip$": "file/Matcha - RP Addons/Matcha Bar (Square).zip"
     },
-    "defaultProfile": "No Profile"
+    "defaultProfile": "Default (Matcha+)"
   },
   "datapacks": {
     "aliases": {
-      "regex:file\\/Matcha_Flavoured_((?:\\d+|_){3,5})\\..*$": "file/Matcha_Flavoured_1_03.zip"
+      "regex:file\\/Matcha_Flavoured_((?:\\d+|_){3,5})\\..*$": "file/Matcha_Flavoured_1_12.zip",
+      "regex:file\\/vanilla-refresh-((?:\\d+|\\.){3,5})\\..*$": "file/vanilla-refresh-1.4.31.zip",
+      "regex:file\\/pk_waystones_V\\.((?:\\d+|\\.){3,5})\\..*26\\.2.*$": "file/pk_waystones_V.3.5.5_mc_26.2.zip"
     },
-    "defaultProfile": "No Profile"
+    "defaultProfile": "Default (Matcha+)"
   }
 }

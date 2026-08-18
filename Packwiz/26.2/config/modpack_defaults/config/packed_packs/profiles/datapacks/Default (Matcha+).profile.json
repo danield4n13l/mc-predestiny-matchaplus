@@ -1,15 +1,25 @@
 {
   "locked": false,
   "name": "Default (Matcha+)",
-  "overrides": {},
+  "overrides": {
+    "file/vanilla-refresh-1.4.31.zip": {
+      "required": true,
+      "position": "BOTTOM"
+    },
+    "file/Matcha_Flavoured_1_12.zip": {
+      "required": true,
+      "position": "BOTTOM"
+    }
+  },
   "packIds": [
     "file/pk_waystones_V.3.5.5_mc_26.2.zip",
+    "easyshulkerboxes:mod_support",
     "easyshulkerboxes:ender_chest",
     "easyshulkerboxes:shulker_boxes",
     "mapstitch:compass_slot",
     "mapstitch:atlas_slot",
     "mapstitch:cheaper_maps",
-    "file/Matcha_Flavoured_1_03.zip",
+    "file/Matcha_Flavoured_1_12.zip",
     "file/vanilla-refresh-1.4.31.zip",
     "vanilla"
   ]

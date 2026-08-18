@@ -186,15 +186,19 @@ hash = "6f4c27f1ded0464d666c0f0285fc43684955d8b83f4157082ec64c6a94ede78a"
 
 [[files]]
 file = "config/modpack_defaults/config/packed_packs/config.json"
-hash = "99b7b52b9f73438c5d62e688f4e0f128a02009674fd1792198b66eb86b32295e"
+hash = "9c55b92067cf7174f4d92da15745cfb31ef153eeab6f38d70abbe22825873211"
 
 [[files]]
 file = "config/modpack_defaults/config/packed_packs/config.meta.json"
-hash = "c4046fc29073b6583ab50c10a51c17f2d2729d1af2ab0a97e7afffbc6a3d4714"
+hash = "ec1b42a9e89bf72cb52a144863f27570351b9817fa3409f6515d1f2ca8609d55"
 
 [[files]]
 file = "config/modpack_defaults/config/packed_packs/profiles/datapacks/Default (Matcha+).profile.json"
-hash = "9739f2ad0093332057188aeaeb99616899867d54ce7e3398656c305aab4e3932"
+hash = "20182af0787528dfdc6fe66621c5ec072c17622bb18de9ee5a45d47e7d25d0a2"
+
+[[files]]
+file = "config/modpack_defaults/config/packed_packs/profiles/resourcepacks/Default (Matcha+).profile.json"
+hash = "5768e7f285626f5e8e7fbdd84a1c6209aead79861abd0f48247ba36e7f0e2464"
 
 [[files]]
 file = "config/modpack_defaults/config/packed_packs/profiles/resourcepacks/Default.profile.json"
@@ -932,7 +936,7 @@ hash = "18d1104706adbaf3912ab0a7d7d2edc8a4aa3ca32b18161202a8928a9629eb39"
 
 [[files]]
 file = "resourcepacks/Fresh Animations/packed_packs.folderpack.json"
-hash = "61f56196dfdc89d5f88a773de0d9477aaffd7b74e7dc0e2a4d8438b19e8650cc"
+hash = "5af32a10eea74292bd87b44e9aa2511e493c95c2dc59d3f68f2fd1728c5ca8a7"
 
 [[files]]
 file = "resourcepacks/Fresh Animations/tras-fresh-player.pw.toml"
@@ -970,7 +974,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/Matcha - RP Addons/packed_packs.folderpack.json"
-hash = "dfb2b7ae29378a95dddfb81b57b6c7fb8889595bb50cca9e32fa15f1b65a8c5a"
+hash = "a9ca29668bde519cbe43401fb14396583c8021ae2d2268d7612dedab5111e6b1"
 
 [[files]]
 file = "resourcepacks/Matcha - RP Addons/theones-eating-animation-pack.pw.toml"
@@ -983,20 +987,20 @@ hash = "3f5982bc7d1805b5be2ff642ee4109483b48e84e8f3924d4f96150c584572ecc"
 metafile = true
 
 [[files]]
-file = "resourcepacks/Punchy!/hyper-punchy.pw.toml"
+file = "resourcepacks/Punchy/hyper-punchy.pw.toml"
 hash = "c1a500647c961f03e2e7b52364e1deefc860f56a6fe340355a04d7b04d05e111"
 metafile = true
 
 [[files]]
-file = "resourcepacks/Punchy!/icon.png"
+file = "resourcepacks/Punchy/icon.png"
 hash = "d9feb24bdb4a55e399fd0177f420afd8fde1f4e824ce5b436c5766dfa1e5557e"
 
 [[files]]
-file = "resourcepacks/Punchy!/packed_packs.folderpack.json"
-hash = "0010151ca7476258e9e52a770a5c62e8f8eb1d7ec0bb48283040920a4e0e636f"
+file = "resourcepacks/Punchy/packed_packs.folderpack.json"
+hash = "5dbd29a7183ed3a54ec545c8bb06cc37f95a5a725ad7575b36db0b613f56f03c"
 
 [[files]]
-file = "resourcepacks/Punchy!/punchy!-compatibility.pw.toml"
+file = "resourcepacks/Punchy/punchy!-compatibility.pw.toml"
 hash = "360b5ed02d5f7d12eb6133917e71e65bb3e266df80b6eabc4ca34d12b2083098"
 metafile = true
 
