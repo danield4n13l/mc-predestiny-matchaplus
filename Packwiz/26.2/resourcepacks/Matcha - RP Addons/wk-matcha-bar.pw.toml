@@ -1,0 +1,13 @@
+name = "Matcha Bar"
+filename = "Matcha Bar (Square).zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gPcvdzbN/versions/9HJhZFUw/Matcha%20Bar%20%28Square%29.zip"
+hash-format = "sha512"
+hash = "aa1bded03397ec3685bc064fa2d254028639f699bdf4ecf88c369aa468444403bfd9667f4ca39d8bab7c0f7acb6991a3ea3ac7b820eaf5d0ca0057dc253a278e"
+
+[update]
+[update.modrinth]
+mod-id = "gPcvdzbN"
+version = "9HJhZFUw"

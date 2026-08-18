@@ -1,0 +1,13 @@
+name = "Glowing ore to Matcha Flavoured"
+filename = "Glowing ores to Matcha_flavoured.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ck1GRwDG/versions/pT5g0FqX/Glowing%20ores%20to%20Matcha_flavoured.zip"
+hash-format = "sha512"
+hash = "b557a09c7224e00506c32d6947cb4501d38de86c770b65d8337e11cfcd90bf6a29a43a46c646a6d1b439266f42c63bc9ecde915fbebfb4fcc8541675a8f88dd7"
+
+[update]
+[update.modrinth]
+mod-id = "ck1GRwDG"
+version = "pT5g0FqX"

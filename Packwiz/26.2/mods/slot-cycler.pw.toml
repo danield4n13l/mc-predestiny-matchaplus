@@ -1,0 +1,18 @@
+name = "Slot Cycler"
+filename = "SlotCycler-v26.2.0-mc26.2.x-Fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3kl8Lmm9/versions/2GskNnlJ/SlotCycler-v26.2.0-mc26.2.x-Fabric.jar"
+hash-format = "sha512"
+hash = "d7356f13355f4a1f7fd9ca7f5079df5a7a86817e32326b16b0e1c71b46a3c8a1c65f2209f51f22995e0e312d2cabfc459b0f4639ed5a597a950dbb91de6f8fdd"
+
+[option]
+optional = true
+default = true
+description = "This mod allows you to cycle through your hotbar slots with a single keybind, making it easier to switch between items quickly. It is MUTUALLY EXCLUSIVE with ItemSwapper!"
+
+[update]
+[update.modrinth]
+mod-id = "3kl8Lmm9"
+version = "2GskNnlJ"

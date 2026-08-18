@@ -1,0 +1,18 @@
+name = "Reliable Recipe Viewer"
+filename = "reliable-recipe-viewer-8.8.0+26.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5VolwT6c/versions/5PD19AN1/reliable-recipe-viewer-8.8.0%2B26.2-fabric.jar"
+hash-format = "sha512"
+hash = "54d8991706fab5bac698f216873404a880605f961bea3875199d551af9f4c13177b0b7738f43bcdce4b59cb1f29c727e1a7ff76ff31f8561942b28570397d786"
+
+[option]
+optional = true
+default = true
+description = "A simple JEI/REI-esque mod, that is more reliable than JEI/REI, as it shows all recipes, including those added by datapacks. It is currently MUTUALLY EXCLUSIVE with Roughly Enough Items (REI)!"
+
+[update]
+[update.modrinth]
+mod-id = "5VolwT6c"
+version = "5PD19AN1"

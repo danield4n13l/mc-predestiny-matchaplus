@@ -1,0 +1,13 @@
+name = "Der's Smooth Shaded Font (Faithful 32x)"
+filename = "§bDer's Shaded Font §532x §3v20§8.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wwU0sn1O/versions/E1gfjONJ/%C2%A7bDer%27s%20Shaded%20Font%20%C2%A7532x%20%C2%A73v20%C2%A78.zip"
+hash-format = "sha512"
+hash = "638f6eb927a2a2e66ec6ce6c5b84bfddb74fa91135340a80e433e16384cf2c8d2e1bfab94b14d86f52ecae350f1e91e3917df845e2c458a2a15fe28b61c57ab9"
+
+[update]
+[update.modrinth]
+mod-id = "wwU0sn1O"
+version = "E1gfjONJ"

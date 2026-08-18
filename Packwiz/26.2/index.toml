@@ -190,19 +190,15 @@ hash = "99b7b52b9f73438c5d62e688f4e0f128a02009674fd1792198b66eb86b32295e"
 
 [[files]]
 file = "config/modpack_defaults/config/packed_packs/config.meta.json"
-hash = "351d39530b59847b200545ed85e9e308e1d03ceabf6ef064a301da13ae69c8ac"
+hash = "c4046fc29073b6583ab50c10a51c17f2d2729d1af2ab0a97e7afffbc6a3d4714"
 
 [[files]]
 file = "config/modpack_defaults/config/packed_packs/profiles/datapacks/Default (Matcha+).profile.json"
 hash = "9739f2ad0093332057188aeaeb99616899867d54ce7e3398656c305aab4e3932"
 
 [[files]]
-file = "config/modpack_defaults/config/packed_packs/profiles/resourcepacks/Default (Matcha+).profile.json"
-hash = "3371a092697f75e16318021488add699f7138358baea41c45aac2e05d1602f23"
-
-[[files]]
 file = "config/modpack_defaults/config/packed_packs/profiles/resourcepacks/Default.profile.json"
-hash = "604af6b96193c6f71ceaa4757d96862cad3f9bf73675f6e04bb760ffa2081513"
+hash = "9eec10dec09b50ae001ff8f7958070d2157bbdb8e58206d15428a74de8609125"
 
 [[files]]
 file = "config/modpack_defaults/config/pickupnotifier-client.toml"
@@ -314,7 +310,7 @@ hash = "db3bd4361a73055d83040a0479d1e62bff8e94dcdd104ed8c0a8e0d60f30c47b"
 
 [[files]]
 file = "datapacks/matcha-flavoured.pw.toml"
-hash = "c8a337031a11301d8fc8914f56f01151da7b2b59733d42207c14344f63d3dfcb"
+hash = "406a8714e82c116feca14517b974a0607dabf8d4671313cc150e98f1d9601a02"
 metafile = true
 
 [[files]]
@@ -349,6 +345,11 @@ metafile = true
 [[files]]
 file = "mods/animaticarefabricated.pw.toml"
 hash = "98f51845428b241d43adfa7da330b1a4b8a842ad708ca4382a3ce3ffc3d6fb23"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "1c5dbdc5e213127ae20ea2e878d8a9b8e052279df69834d41f19f3f076d2ed9f"
 metafile = true
 
 [[files]]
@@ -512,6 +513,11 @@ hash = "c1d0e2bf847dc609663d8e39d77843f92dafe6078d64b8d6e92671a650536436"
 metafile = true
 
 [[files]]
+file = "mods/effect-insights.pw.toml"
+hash = "8975e7e096a35b6a158a18cd214148092b44aaafc6aa2819aed3cb0ee1b6e69f"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "88467a7bdda3717c87a35e0833daf833d69603794746106ae20c56408bc2f854"
 metafile = true
@@ -562,6 +568,11 @@ hash = "c5dd9245953baf767f827a3beb198287e47760f4e728965aadccbf7b5d326262"
 metafile = true
 
 [[files]]
+file = "mods/hovering-hotbar.pw.toml"
+hash = "4279c1f3cbf29f83f3b345c155be2799ab396931e831b652c9e758cd923a3b5d"
+metafile = true
+
+[[files]]
 file = "mods/iceberg.pw.toml"
 hash = "bc20df12a25903f6895af3469b667b0b9695ece55d65700e2a029cd4e86d1196"
 metafile = true
@@ -572,8 +583,18 @@ hash = "4558d459a64d360ef8954016a272f690b45e74fe8f078388a5a6329e5fa973f6"
 metafile = true
 
 [[files]]
+file = "mods/immersive-hotbar.pw.toml"
+hash = "08bb96b12bccdbf0e50e227ddaf38d956184692a1806f7dc5ef724f03e5fd698"
+metafile = true
+
+[[files]]
+file = "mods/inventory-interactions.pw.toml"
+hash = "38c46a3cd0fff40768d6c96f4bfd71f63f68a5f6d48d2d7b340fa153b1c7b93d"
+metafile = true
+
+[[files]]
 file = "mods/inventory-particles.pw.toml"
-hash = "51c9561cad8239b1fb44ce83164a3a7d1db3bd2e7918136f4580a0ae1b466219"
+hash = "d4f8418f2efbb8e83357cfdca1bc2eede8cf1e28054a2f3c59e70a6e81edab26"
 metafile = true
 
 [[files]]
@@ -583,7 +604,7 @@ metafile = true
 
 [[files]]
 file = "mods/itemswapper.pw.toml"
-hash = "c853e99c5d2ea586b38308c542c0f6f04aa465a79b5a2df400a245217ab06087"
+hash = "1b9c0ceea380a5e2796aa9e3cbe81b9faddab6160b65037914310fda38aec666"
 metafile = true
 
 [[files]]
@@ -604,6 +625,11 @@ metafile = true
 [[files]]
 file = "mods/language-reload.pw.toml"
 hash = "807a319ce0e802960796fc6a609e7d96a8566f161ddc60424ebc1d4fae2da80a"
+metafile = true
+
+[[files]]
+file = "mods/libjf.pw.toml"
+hash = "dbbc00eb309b2104e4f99f1a76d4c090b0ba9c8c836d5726f138d914552ff36e"
 metafile = true
 
 [[files]]
@@ -707,8 +733,13 @@ hash = "44f9b6fd46c582e4468eb8584e7505c154575f83581030fa4e823bb3fc981f4c"
 metafile = true
 
 [[files]]
+file = "mods/polytone.pw.toml"
+hash = "27c847fe88025e2f32edcc294cb975b205f3f34233f778e96110b3038f59049a"
+metafile = true
+
+[[files]]
 file = "mods/punchy-fpa.pw.toml"
-hash = "72f5b9aa15a8e979482c9c0d44d0b26860dbc69fad07971b857e26eb574b8b77"
+hash = "47c02554ac96fac8c6e05816082739ca3eef376cd87c0793bd183674bc30ae7c"
 metafile = true
 
 [[files]]
@@ -722,8 +753,18 @@ hash = "c959e9cac588a9648b124660f05aba76583f4912acafbb4661e2ba81e7048c1e"
 metafile = true
 
 [[files]]
+file = "mods/reach-behind.pw.toml"
+hash = "bc7c120e9b586ee0669d3f04589643e4affdf6cb090698c035b205207225e40e"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "a4c435e9a1f73fc2bc34b144e582c2e019d0a3eec99925ddd2aaae727370ea76"
+metafile = true
+
+[[files]]
+file = "mods/rei.pw.toml"
+hash = "bae56ef1fd78489820d8d3c85358039f8bac1a64b604e98c1f7a1f5727167fec"
 metafile = true
 
 [[files]]
@@ -732,8 +773,23 @@ hash = "b5b8c2fee800c5c02f5113dce6b983309edde643006383cd2c783a7a19d8ca16"
 metafile = true
 
 [[files]]
+file = "mods/respackopts.pw.toml"
+hash = "2c5b72f2e72b328d1506b3dea227fd701a0d70cc6a88e30da57a62230a49bd88"
+metafile = true
+
+[[files]]
 file = "mods/rrls.pw.toml"
 hash = "29c2c07478441f180f25634e88cd0e58c2688ce48fda37c30749d9b14bdcf83c"
+metafile = true
+
+[[files]]
+file = "mods/rrv.pw.toml"
+hash = "3a0623ead11f75dd7751bf654d80d2f1e554945b5656bd30f592f3a7725313ac"
+metafile = true
+
+[[files]]
+file = "mods/shared-advancements.pw.toml"
+hash = "40f8ad7ef271fc2b33f3f484ce93d89467c48e46f22e25d891b0856e6d76ad46"
 metafile = true
 
 [[files]]
@@ -749,6 +805,21 @@ metafile = true
 [[files]]
 file = "mods/skyboxify.pw.toml"
 hash = "17870f05a044930633b8895fc2c283fd3cea42e0257de5783129b9085740d8a7"
+metafile = true
+
+[[files]]
+file = "mods/slot-cycler.pw.toml"
+hash = "7584eb8175c68bf164f832f47b276a162aa7476f45cfe052c3644a097b0a2419"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "23bd2f19c11a1b0b2870dafd6d5321af3549b22e84149bfd6ff3ff49af388788"
+metafile = true
+
+[[files]]
+file = "mods/sodium-shadowy-path-blocks.pw.toml"
+hash = "145ed91c38778663d923bd1d08484e0a5da630c08d3c8dcf244391079322f9c2"
 metafile = true
 
 [[files]]
@@ -832,37 +903,111 @@ hash = "393c8e4dc6e15eecc32e152d835cd8f3dce96b40b5984ca00b6e0142ede7396f"
 metafile = true
 
 [[files]]
-file = "resourcepacks/_default_base/chat-reporting-helper.pw.toml"
+file = "resourcepacks/Default - Base/chat-reporting-helper.pw.toml"
 hash = "3a34b65d2856f4f75023f02b712583472b3c0e7444b71da3ace465ef389af7d2"
 metafile = true
 
 [[files]]
-file = "resourcepacks/_default_base/packed_packs.folderpack.json"
-hash = "69c010e3b9043d5a49d0b452bf348deecc69f26490116206eb89bee0564cb785"
+file = "resourcepacks/Default - Base/packed_packs.folderpack.json"
+hash = "4a758cebf4fd5d73bc3dff2e08e6b29604805506f87729e0c40c1c30ca2bea3c"
 
 [[files]]
-file = "resourcepacks/_default_base/translations-for-sodium.pw.toml"
+file = "resourcepacks/Default - Base/translations-for-sodium.pw.toml"
 hash = "c1bd92e3b78c218bab049278422bc2a8d6d865a780ad1fdef1807660ca9631bf"
 metafile = true
 
 [[files]]
-file = "resourcepacks/fa-player-extension.pw.toml"
+file = "resourcepacks/Fresh Animations/fa-player-extension.pw.toml"
 hash = "2e1a6866e4366cebe200dcf71ab52923b7653f76dc48741b93411ee3bf77372a"
 metafile = true
 
 [[files]]
-file = "resourcepacks/fresh-animations.pw.toml"
+file = "resourcepacks/Fresh Animations/fresh-animations.pw.toml"
 hash = "213428b7676adfaa1c59fcfe93e6e7f3d0257e236f32a5a245eb0fc966e1b218"
 metafile = true
 
 [[files]]
-file = "resourcepacks/matcha-flavoured.pw.toml"
-hash = "c8a337031a11301d8fc8914f56f01151da7b2b59733d42207c14344f63d3dfcb"
+file = "resourcepacks/Fresh Animations/icon.png"
+hash = "18d1104706adbaf3912ab0a7d7d2edc8a4aa3ca32b18161202a8928a9629eb39"
+
+[[files]]
+file = "resourcepacks/Fresh Animations/packed_packs.folderpack.json"
+hash = "61f56196dfdc89d5f88a773de0d9477aaffd7b74e7dc0e2a4d8438b19e8650cc"
+
+[[files]]
+file = "resourcepacks/Fresh Animations/tras-fresh-player.pw.toml"
+hash = "bf825aff575d42c7b992d0e6b39cd92c28ea62fc1910007528779ea86711c33a"
 metafile = true
 
 [[files]]
-file = "resourcepacks/punchy!-compatibility.pw.toml"
+file = "resourcepacks/Matcha - RP Addons/eating-animations-matcha-flavoured-expansion.pw.toml"
+hash = "314c2396ad61f6dac693ee111ec21365097ee0f951d6a3e80f8fbace738dc6bc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Matcha - RP Addons/flavours-animated.pw.toml"
+hash = "3e1340f766b5a2d09d17cc498277604f0131b64b8ffa3b8d62fe1c7fcd22aa79"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Matcha - RP Addons/glowing-ore-to-matcha-flavoured.pw.toml"
+hash = "61e0be349703cfeacfc4f8e80b11c3f836653017b4b0d097d6a8a8cf39cd48c4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Matcha - RP Addons/icon.png"
+hash = "d4e9071b08fc1b6b82ce636c835c05bf59335c30a9d66cf9b2a1e0ad1377c489"
+
+[[files]]
+file = "resourcepacks/Matcha - RP Addons/matcha-block-overlays.pw.toml"
+hash = "8f26aafbf85822c4285c97f166f58d707252c3a83279269003ecbdbf7c275b4a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Matcha - RP Addons/matcha-flavoured-advancement-plaques.pw.toml"
+hash = "7acc2c6dde940e552bc257963737446b80a6de86d1fe4be111ae776e033e7dbe"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Matcha - RP Addons/packed_packs.folderpack.json"
+hash = "dfb2b7ae29378a95dddfb81b57b6c7fb8889595bb50cca9e32fa15f1b65a8c5a"
+
+[[files]]
+file = "resourcepacks/Matcha - RP Addons/theones-eating-animation-pack.pw.toml"
+hash = "06914d64c0b9532f7d6c54699fdb3956671bdfd21c972b40c38da5c9f70ffeb9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Matcha - RP Addons/wk-matcha-bar.pw.toml"
+hash = "3f5982bc7d1805b5be2ff642ee4109483b48e84e8f3924d4f96150c584572ecc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Punchy!/hyper-punchy.pw.toml"
+hash = "c1a500647c961f03e2e7b52364e1deefc860f56a6fe340355a04d7b04d05e111"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Punchy!/icon.png"
+hash = "d9feb24bdb4a55e399fd0177f420afd8fde1f4e824ce5b436c5766dfa1e5557e"
+
+[[files]]
+file = "resourcepacks/Punchy!/packed_packs.folderpack.json"
+hash = "0010151ca7476258e9e52a770a5c62e8f8eb1d7ec0bb48283040920a4e0e636f"
+
+[[files]]
+file = "resourcepacks/Punchy!/punchy!-compatibility.pw.toml"
 hash = "360b5ed02d5f7d12eb6133917e71e65bb3e266df80b6eabc4ca34d12b2083098"
+metafile = true
+
+[[files]]
+file = "resourcepacks/matcha-flavoured.pw.toml"
+hash = "406a8714e82c116feca14517b974a0607dabf8d4671313cc150e98f1d9601a02"
+metafile = true
+
+[[files]]
+file = "resourcepacks/smooth-shaded-font.pw.toml"
+hash = "e2ea609547513fc0497869d3cbc610cf9e62869fb92fea0a8fecaf6d1269e564"
 metafile = true
 
 [[files]]

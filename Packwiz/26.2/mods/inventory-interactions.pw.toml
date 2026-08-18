@@ -1,0 +1,13 @@
+name = "Inventory Interactions"
+filename = "InventoryInteractions-2.0.0+26.2+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FCzmUKBr/versions/aU9NxRib/InventoryInteractions-2.0.0%2B26.2%2Bfabric.jar"
+hash-format = "sha512"
+hash = "f86fe554b6d291583d1d0def02967c6426bcf22420bb8733cf6d4328ea48e54270f5fa3a8f77adafa631fc403de73c976619b06f90280ab5e8584e1c0992a1bf"
+
+[update]
+[update.modrinth]
+mod-id = "FCzmUKBr"
+version = "aU9NxRib"

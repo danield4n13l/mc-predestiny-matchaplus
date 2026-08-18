@@ -1,0 +1,13 @@
+name = "Hovering Hotbar"
+filename = "HoveringHotbar-v26.2.1-mc26.2.x-Fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/IJ4PIJR2/versions/MK1sBb4k/HoveringHotbar-v26.2.1-mc26.2.x-Fabric.jar"
+hash-format = "sha512"
+hash = "2a83018a38b80e18d6020febb6a207295e2251089864b1b9bb6649fe50dca70eca49260b99fe3029d109a5f1909ad286505916e44136922bdd9000c3d67f5ba4"
+
+[update]
+[update.modrinth]
+mod-id = "IJ4PIJR2"
+version = "MK1sBb4k"

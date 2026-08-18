@@ -1,0 +1,17 @@
+name = "Shared Advancements"
+filename = "sharedadvancements-fabric-26.2-6.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/78EIgPlj/versions/2F9XsA5X/sharedadvancements-fabric-26.2-6.1.0.jar"
+hash-format = "sha512"
+hash = "0f4f74784ce7936f460b71bd02e789ba1fa883cc0c32924133c94cd8ce36c4134fc65d5c1f08c3bd41a9ac9ee669c1c45d90f4d24dc6fee012611dc9c0ece4e7"
+
+[option]
+optional = true
+description = "This mod allows you to share advancements with other players on the server."
+
+[update]
+[update.modrinth]
+mod-id = "78EIgPlj"
+version = "2F9XsA5X"

@@ -1,0 +1,13 @@
+name = "Eating Animations (Matcha Flavoured Expansion)"
+filename = "Theone's Eating Animations (Matcha Expansion).zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/JK3eqOrQ/versions/1Jn9p556/Theone%27s%20Eating%20Animations%20%28Matcha%20Expansion%29.zip"
+hash-format = "sha512"
+hash = "76f5bbea7328938dbe69fcf04993becbb9f0a65062e27377bd6061aeb8e1e016348fdf35e385b6a14fb0ac59d8af649e0f8afcec016dcf87d58d0e3959dab9d5"
+
+[update]
+[update.modrinth]
+mod-id = "JK3eqOrQ"
+version = "1Jn9p556"
